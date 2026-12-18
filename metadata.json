@@ -1,0 +1,6 @@
+{
+  "name": "TOUMIA — تومية",
+  "description": "تطبيق مطعم تومية للمأكولات السورية — اطلب ساندوتش شاورما الفراخ السوري وتابع حالة طلبك لحظيًا مع لوحة تحكم متكاملة للإدارة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
